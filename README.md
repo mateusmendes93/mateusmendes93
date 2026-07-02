@@ -5,7 +5,7 @@ Sou um **Education Program Leader** e **Global Strategist** com foco na intersec
 📄 **[Access my complete Evidence Portfolio (PDF) here](Evidence_Portfolio_Mateus_Mendes_Pereira_EN.pdf)**
 
 ### 🔭 O que estou construindo
-- ⚽ **Seita do Hexa:** Uma plataforma full-stack de bolão esportivo em tempo real com auto-scoring e arquitetura serverless (TypeScript, React 19, Supabase, Cloudflare Workers). 
+- ⚽ **Bolão do Hexa:** Uma plataforma full-stack de bolão esportivo em tempo real com auto-scoring e arquitetura serverless (TypeScript, React 19, Supabase, Cloudflare Workers). 
 - 🧠 **Educação e IA:** Explorando a criação de alguns recursos de IA na Educação, criando fluxos de aprendizagem escaláveis e desenvolvendo MVPs para tutoria de estudantes.
 
 ### 🌱 Destaques da Trajetória
